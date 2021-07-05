@@ -13,7 +13,7 @@
 
 
 ### Performance Features
-* [Vignette Shader](https://github.com/theproadam/XFDraw/wiki/Fast-Vignette-Shader)
+* [Fast Vignette](https://github.com/theproadam/XFDraw/wiki/Fast-Vignette-Shader)
 
 
 
