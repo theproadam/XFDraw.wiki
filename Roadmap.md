@@ -1,9 +1,13 @@
+## v0.5.x
+- Add non-realtime RayTracing support
+
 ## v0.4.5
-- Add advanced VS/FS
+- Finish implementing the advanced VS/FS
+- Create better demos
 
 ## v0.4.4
 - Add simple VS/FS
-
+- Decide on how to fix perspective/orthographic interpolation
 
 ## v0.4.3
 - Base release
