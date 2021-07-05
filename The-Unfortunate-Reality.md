@@ -32,7 +32,7 @@ void ExecuteShader(MultiplyBy* ptr)
 }
 void* myShader = &ExecuteShader;
 ```
-Later the shader is registered, but that is irrelevant as that only happens once during startup. The bigger issue revolves around the constant requirement of pointers. **Firstly**, executing a inlined method by the compiler is far faster than having to first execute a method at a pointer, and the execute another method. The struct `main()` method can be inlined, but I not sure about the resultant performance benefit. **Secondly**, short of editing, compile and inlining the code into the rendering core, the mass use of pointers is unfortunately required to access multiple framebuffers. 
+Later the shader is registered, but that is irrelevant as that only happens once during startup. The bigger issue revolves around the constant requirement of pointers. **Firstly**, executing a inlined method by the compiler is far faster than having to first execute a method at a pointer, and the execute another method. The struct `main()` method can be inlined, however I am not sure if there would be a performance benefit. **Secondly**, short of editing, compile and inlining the code into the rendering core, the mass use of pointers is unfortunately required to access multiple framebuffers. 
 
 While the reading/writing to pointers is not a huge performance hit, since the hardcoded code also uses framebuffer pointers, the issue arises from the loop that increments all of these pointers:
 ```c++
