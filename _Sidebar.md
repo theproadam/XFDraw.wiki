@@ -9,6 +9,7 @@
 * [Blitting to the form](https://github.com/theproadam/XFDraw/wiki/Blitting-to-a-form)
 
 ### Advanced Features
+* [Blitting bitmaps](https://github.com/theproadam/XFDraw/wiki/Blitting-bitmaps)
 
 
 ### Performance Features
