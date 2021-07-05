@@ -10,7 +10,8 @@
 
 ### Advanced Features
 * [Blitting bitmaps](https://github.com/theproadam/XFDraw/wiki/Blitting-bitmaps)
-
+* [RAM Usage logging](
+https://github.com/theproadam/XFDraw/wiki/RAM-usage-logging)
 
 ### Performance Features
 * [Fast Vignette Shader](https://github.com/theproadam/XFDraw/wiki/Fast-Vignette-Shader)
