@@ -4,6 +4,7 @@
 ## v0.4.5
 - Finish implementing the advanced VS/FS
 - Create better demos
+- Fix a pointer casting issue
 
 ## v0.4.4
 - Add simple VS/FS
