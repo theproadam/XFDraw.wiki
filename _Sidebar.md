@@ -11,7 +11,7 @@
 ### Advanced Features
 * [Blitting bitmaps](https://github.com/theproadam/XFDraw/wiki/Blitting-bitmaps)
 * [RAM Usage logging](https://github.com/theproadam/XFDraw/wiki/RAM-usage-logging)
-* [Pixel and Tris Count](https://github.com/theproadam/XFDraw/wiki/Triangle-and-Pixel-Counts)
+* [Pixel and Triangle Count](https://github.com/theproadam/XFDraw/wiki/Triangle-and-Pixel-Counts)
 
 
 ### Performance Features
