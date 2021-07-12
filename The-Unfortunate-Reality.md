@@ -68,9 +68,11 @@ __declspec(dllexport) void VignettePass(long* TargetBuffer, float* SourceBuffer,
 
 Here is a 1000 iteration benchmark of both performance test for a 1600x900 buffer:
 
-| Method        | Avg. Time (ms)|
-| ------------- | ------------- |
-| Hard Coded    | 0.4823924     |
-| Custom Shader | 1.6230542     |
+| Method         | Avg. Time (ms)|
+| -------------  | ------------- |
+| Hard Coded     | 0.4823924     |
+| Custom Shader  | 1.6230542     |
+| Empty Shader   | 0.3524819     |
 
 That's a **3.36X** performance improvement.
+Note how the empty shader uses an entire 0.35ms just as overhead.
