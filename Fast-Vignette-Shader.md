@@ -1,6 +1,6 @@
 ## Fast Vignette
 To use the fast vignette shader, you must first have a initialized float buffer that contains all of your multiplication values for each pixel.
-<br/> Obviously, you will also need a color buffer to apply this vignette filer too.
+<br/> Obviously, you will also need a color buffer to apply this vignette filter too.
 ```c#
 GLTexture vignetteBuffer;
 GLTexture colorBuffer;
