@@ -1,0 +1,18 @@
+## Parallelization and Memory Bandwidth issue
+XFDraw uses per face parallelization which can result can terrible performance if an entire face takes up the screen, as only one thread will be rendering it. Because of this XFDraw has custom screenspace shaders that handle parallelization per row, so using deferred rendering is strongly suggested.
+
+## Pixel flickering
+Another issue regarding per pixel parallelization is where some pixels "flicker through" other pixels, almost as if they were z-fighting.
+This usually happens because sometimes a two threads are simultaneously depth testing and writing to a pixel.
+
+### Solutions
+1. Perform a late depth test
+###### Right before setting your values you can compare your fragments depths with a reference to the depth buffers fragment with `gl_FragDepth`.
+2. Use deferred rendering
+###### The less time you take in your fragment shader the smaller the window is for pixel flickering.
+3. Disable parallelization
+###### Disable parallelization with the compile option `CompileOption.UseFor`. Note this will severely impact overall performance.
+
+
+
+
