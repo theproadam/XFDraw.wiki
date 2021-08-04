@@ -1,14 +1,23 @@
-## v0.5.x
-- Add non-realtime RayTracing support
+## v0.5.0
+- Release v0.5.0 version
 
-## v0.4.5
-- Finish implementing the advanced VS/FS
-- Create better demos
-- Fix a pointer casting issue
+## v0.4.x
+- Attempt FXAA hard-coded shader
+- Attempt to fix MSAA
 
-## v0.4.4
-- Add simple VS/FS
-- Decide on how to fix perspective/orthographic interpolation
+## v0.4.x
+- Create deferred rendering demo
+- Create "ray-traced" volumetric shadows demo
+- Create SSAO demo
+
+## v0.4.x
+- Fix clipping planes leaving a merged vertex on edges
+- Fix clipping plane merged vertex breaking face culling
+- Fix clipping plane merged vertex breaking `Scanline()`
+
+## v0.4.x
+- Add sampler1D
+- Add sampler2D support for `float`, `vec2` and `vec3` via C++ templates.
 
 ## v0.4.3
-- Base release
+- Current Version
