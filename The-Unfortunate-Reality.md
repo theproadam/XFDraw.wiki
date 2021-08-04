@@ -1,3 +1,5 @@
+## XFDraw's shader code has changed after this post. The custom shader overhead is now essentially zero.
+
 ## The problem with custom shader code
 The unfortunate reality is that hard coded performance features will **always** outperform any custom written shader code. Lets look at why this occurs:
 
