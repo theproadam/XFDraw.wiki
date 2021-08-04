@@ -1,7 +1,7 @@
 ### Introduction
 * [Home](https://github.com/theproadam/XFDraw/wiki)
 * [Roadmap](https://github.com/theproadam/XFDraw/wiki/Roadmap)
-* [The Unfortunate Reality](https://github.com/theproadam/XFDraw/wiki/The-Unfortunate-Reality)
+* [Key issues](https://github.com/theproadam/XFDraw/wiki/Key-Issues)
 
 ### Quickstart
 * [Initializing the renderer](https://github.com/theproadam/XFDraw/wiki/Initializing-the-renderer)
