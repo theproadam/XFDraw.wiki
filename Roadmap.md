@@ -10,13 +10,13 @@
 - Create "ray-traced" volumetric shadows demo
 - Create SSAO demo
 
-## v0.4.x
+## v0.4.x [Done, needs merging]
 - Fix clipping planes leaving a merged vertex on edges
 - Fix clipping plane merged vertex breaking face culling
 - Fix clipping plane merged vertex breaking `Scanline()`
 - OR remove the roundf(x) on the XYZ to XY transforms, and fix pixel skipping on the XYZ to XY transform
 
-## v0.4.x
+## v0.4.x [Done]
 - Add sampler1D
 - Add sampler2D support for `float`, `vec2` and `vec3` via C++ templates.
 
