@@ -5,7 +5,7 @@
 - Attempt FXAA hard-coded shader
 - Attempt to fix MSAA
 
-## v0.4.x
+## v0.4.x [Done]
 - Create deferred rendering demo
 - Create "ray-traced" volumetric shadows demo
 - Create SSAO demo
