@@ -1,13 +1,13 @@
 ## Creating buffers
 To create a color and depth buffer, you will need to instanciate two `GLTexture` objects with the size of your viewport:
 ```c#
-GLTexture frameBuffer = new GLTexture(ViewportWidth, ViewportHeight);
-GLTexture depthBuffer = new GLTexture(ViewportWidth, ViewportHeight);
+GLTexture colorBuffer = new GLTexture(ViewportWidth, ViewportHeight, typeof(Color4));
+GLTexture depthBuffer = new GLTexture(ViewportWidth, ViewportHeight, typeof(float));
 ```
 
 GLTexture uses `Marshal.AllocHGlobal()` so it is recommended to clear the buffers as they are not zeroed.
 ```c#
-GL.Clear(frameBuffer);
+GL.Clear(colorBuffer);
 GL.Clear(depthBuffer);
 ```
 And thats it!
