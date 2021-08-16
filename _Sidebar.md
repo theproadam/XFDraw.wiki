@@ -9,7 +9,7 @@
 * [Blitting to the form](https://github.com/theproadam/XFDraw/wiki/Blitting-to-a-form)
 
 ### Shaders
-* [Writing a Shader]()
+* [Writing a Shader](https://github.com/theproadam/XFDraw/wiki/Writing-a-shader)
 * [Compiling a Shader]()
 * [Screenspace Shaders]()
 * [Shader Features]()
