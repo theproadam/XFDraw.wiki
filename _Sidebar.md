@@ -8,6 +8,9 @@
 * [Creating a framebuffer](https://github.com/theproadam/XFDraw/wiki/Creating-the-color-and-depth-buffer)
 * [Blitting to the form](https://github.com/theproadam/XFDraw/wiki/Blitting-to-a-form)
 
+### Compiling Shaders
+* [Writing A Shader]()
+
 ### Advanced Features
 * [Blitting bitmaps](https://github.com/theproadam/XFDraw/wiki/Blitting-bitmaps)
 * [RAM Usage logging](https://github.com/theproadam/XFDraw/wiki/RAM-usage-logging)
