@@ -18,4 +18,5 @@ This usually happens because sometimes a two threads are simultaneously depth te
 ## Some math.h functions are slow
 It is strongly recommended to use your own min, max and abs functions as for some reason the ones from `math.h` are very slow.
 
-
+## You can't read and write to the same buffer without any issues
+I'm not sure if you can do this in OpenGL or not, however you cannot read and then write to the same buffer (ie a blur function). You will need separate input and output buffers.
