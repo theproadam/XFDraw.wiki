@@ -22,10 +22,11 @@ GLTexture cobblestone = ...;
 //Assign the sampler2D:
 myShader.SetValue("myTexture", cobblestone );
 
-int borderColor = Color.White.ToArgb();
+//Set a border color
+int bColor = Color.White.ToArgb();
 
 //Configure the sampler2D:
-myShader.ConfigureTexture("myTexture", TextureFiltering.GL_NEAREST, TextureWarp.GL_CLAMP_TO_BORDER, borderColor );
+myShader.ConfigureTexture("myTexture", TextureFiltering.GL_NEAREST, TextureWarp.GL_CLAMP_TO_BORDER, bColor);
 
 //Another configuration option:
 myShader.ConfigureTexture("myTexture", TextureFiltering.GL_LINEAR, TextureWarp.GL_REPEAT);
