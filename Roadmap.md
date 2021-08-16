@@ -1,7 +1,7 @@
 ## v0.5.0
 - Release v0.5.0 version
 
-## v0.4.x
+## v0.4.x [FXAA Done]
 - Attempt FXAA hard-coded shader
 - Attempt to fix MSAA
 
