@@ -24,5 +24,7 @@ You can also create buffers of custom sizes. Obviously it is recommended to use 
 ```c#
 GLTexture worldBuffer = new GLTexture(ViewportWidth, ViewportHeight, typeof(Vector3));
 GLTexture zaxis_noise = new GLTexture(ViewportWidth, ViewportHeight, typeof(Vector2));
-
 ```
+
+### Reading and writing to frame buffers
+See the ![Buffer locking tutorial](https://github.com/theproadam/XFDraw/wiki/Texture-and-Buffer-Read-and-Writing) to see how to read and write to the buffers in c#.
