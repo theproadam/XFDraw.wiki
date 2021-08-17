@@ -14,10 +14,7 @@ GL.Clear(depthBuffer);
 colorBuffer.Clear();
 depthBuffer.Clear();
 ```
-And thats it!
-
 #### WARNING: XFDraw encodes depth buffers in `value = farClippingPlane - realDepth;`
-
 
 ### Creating buffers that are not 32bpp
 You can also create buffers of custom sizes. Obviously it is recommended to use the base types:
