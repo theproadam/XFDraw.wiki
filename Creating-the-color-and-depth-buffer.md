@@ -9,15 +9,17 @@ GLTexture uses `Marshal.AllocHGlobal()` so it is recommended to clear the buffer
 ```c#
 GL.Clear(colorBuffer);
 GL.Clear(depthBuffer);
+
+//OR
+colorBuffer.Clear();
+depthBuffer.Clear();
 ```
 And thats it!
 
 ### Creating buffers that are not 32bpp
-To create a buffer that is not 32bpp, you can use the additional ByteStride param.
+You can also create buffers of custom sizes. Obviously it is recommended to use the base types:
 ```c#
-GLTexture myBuffer = new GLTexture(ViewportWidth, ViewportHeight, BytesPerPixel);
-```
-Alternatively you can use the type method:
-```c#
-GLTexture myBuffer = new GLTexture(1024, 768, typeof(MyStruct));
+GLTexture worldBuffer = new GLTexture(ViewportWidth, ViewportHeight, typeof(Vector3));
+GLTexture z_axis_noise = new GLTexture(ViewportWidth, ViewportHeight, typeof(Vector2));
+
 ```
