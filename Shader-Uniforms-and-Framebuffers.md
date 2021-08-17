@@ -63,6 +63,7 @@ void main()
         //Transform fragment position into shadow map coordinate
         vec3 uv = shadowProj * (shadowRot * (frag_pos - shadowCameraPos));
         float shadowDepth = shadowProj.farZ - texture<float>(shadowMap, uv);
+        shadowResult = uv.z > src + shadowBias ? 0.0f : 1.0f;
     }
     [...]
 }
