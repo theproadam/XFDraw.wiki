@@ -38,6 +38,36 @@ basicShader.SetValue("cameraRot", rotationMatrix);
 ```
 #### WARNING: No type checking is performed. If you `SetValue()` a uniform that is a float with a integer, those integer bytes will be treated as a float bytes! This is the same for `AssignBuffer()`. Only size checking is done!
 
+## Assigning 1D textures, 2D texture, cubemaps and projection matrices
+To assign texture types please see the [Sampling Texture and Buffers](https://github.com/theproadam/XFDraw/wiki/Sampling-Textures-&-Buffers) page.
+<br/>To assign projection matrices, you will first have to set its width and height transforms, and then use SetValue():
+```c#
+//Create projection matrix for the shadow renderer
+GLMatrix shadowProj = GLMatrix.Orthographic(100f, shadowMap.Width, shadowMap.Height);
+
+//Assign the viewport size for transforms. (Only required if you plan on using SetValue())
+shadowProj.SetViewportSize(shadowMap.Width, shadowMap.Height);
+
+//Assign the uniform
+lightShader.SetValue("shadowProj", shadowProj);
+```
+Example shader code representing `GLMatrix`:
+```glsl
+[...]
+uniform GLMatrix shadowProj;
+
+void main()
+{
+    [...]
+    if (diff != 0){
+        //Transform fragment position into shadow map coordinate
+        vec3 uv = shadowProj * (shadowRot * (pos - shadowPos));
+        float shadowDepth = shadowProj.farZ - texture<float>(shadowMap, uv);
+    }
+    [...]
+}
+```
+
 ## Custom Structs
 XFDraw also supports custom structs.
 You can use both OpenGL like methods, or you can create your own C# struct:
