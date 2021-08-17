@@ -67,7 +67,7 @@ void main()
     [...]
 }
 ```
-
+###### Remember that GLMatrix is not a matrix. It just has special `operator*` overloads
 ## Custom Structs
 XFDraw also supports custom structs.
 You can use both OpenGL like methods, or you can create your own C# struct:
