@@ -9,7 +9,7 @@ This usually happens because sometimes a two threads are simultaneously depth te
 
 ### Solutions
 1. Perform a late depth test
-###### Right before setting your values you can compare your fragments depths with a reference to the depth buffers fragment with `gl_FragDepth`.
+###### Right before setting your values you can compare your fragments depths with a reference to the depth buffers fragment with `gl_FragDepth`. You can see how to do this in the Shader Variables Tab
 2. Use deferred rendering
 ###### The less time you take in your fragment shader the smaller the window is for pixel flickering.
 3. Disable parallelization
