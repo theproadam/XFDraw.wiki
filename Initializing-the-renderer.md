@@ -1,6 +1,8 @@
 ## Initialization
 Unlike renderXF, there is no need to initialize anything, as XFDraw uses a static class called `GL`.
 
+#### Page is deprecated. Will be replaced soon.
+
 It is recommended to call `GL.Initialize();` to perform compatibility checks and DLL importing during startup, instead of a less convenient time where the first `GL` method is called.
 
 ### Lets look at some of the methods offered by the `GL` class:
