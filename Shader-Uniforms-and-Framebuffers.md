@@ -39,4 +39,28 @@ basicShader.SetValue("cameraRot", rotationMatrix);
 #### WARNING: No type checking is performed. If you `SetValue()` a uniform that is a float with a integer, those integer bytes will be treated as a float bytes! This is the same for `AssignBuffer()`. Only size checking is done!
 
 ## Custom Structs
-XF
+XFDraw also supports custom structs.
+You can use both OpenGL like methods, or you can create your own C# struct:
+
+```c#
+basicShader.SetValue("lightData.lightPosition", lightPosition);
+basicShader.SetValue("lightData.lightColor", lightColor);
+basicShader.SetValue("lightData.lightColor", lightDirection);
+```
+Or, you can declare a struct
+```c#
+struct myStruct
+{
+    public Vector3 lightPosition;
+    public Vector3 lightColor;
+    public Vector3 lightDirection;
+}
+```
+And then directly use SetValue() with the struct.
+```c#
+myStruct structData = ...;
+//And then directly set the value
+basicShader.SetValue("lightData", structData);
+```
+###### Note: I have not used this feature in a while. I'm not sure if it even fully works.
+
