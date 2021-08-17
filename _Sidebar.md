@@ -17,7 +17,7 @@
 ### Advanced Features
 * [Blitting bitmaps](https://github.com/theproadam/XFDraw/wiki/Blitting-bitmaps)
 * [RAM Usage logging](https://github.com/theproadam/XFDraw/wiki/RAM-usage-logging)
-* [Texture and Buffer Locking]()
+* [Reading & Writing Buffers](https://github.com/theproadam/XFDraw/wiki/Texture-and-Buffer-Locking)
 * [Enabling MSAA]()
 
 ### Performance Features
