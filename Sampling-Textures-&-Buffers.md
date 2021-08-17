@@ -69,3 +69,34 @@ void main()
 ```
 
 ## Sampling 1 dimensional buffers
+You can sample one dimensional buffers just by using `texture` again but with a `sampler1D`. Without any `<T>` template the return type will be a float. Note that the stride multiplication is done automatically.
+```glsl
+[...]
+uniform sampler1D ssao_kernel;
+void main()
+{
+	for (int i = 0; i < kernel_size; i++){
+		vec3 ssao_pos = texture<vec3>(ssao_kernel, i);
+		//OR the slower method (3x more calls and bound checks)
+		vec3 ssao_pos  = vec3(texture(ssao_kernel, i * 3 + 0), texture(ssao_kernel, i * 3 + 1), texture(ssao_kernel, i * 3 + 2));
+
+		[...]
+	}
+}
+```
+
+## Writing to buffers
+You can write to a 2D texture too by using the `textureWrite` method:
+```glsl
+[...]
+uniform sampler2D targetTexture;
+
+void main()
+{
+	textureWrite<float>(targetTexture, int2(x, y), 10.0f);
+}
+```
+
+## Extra textureNEAREST and textureBILINEAR methods.
+You can use these methods to force the shader to use bilinear or nearest interpolation methods. The `texture` method uses these methods after it determines which sampling mode to use.
+
