@@ -4,7 +4,7 @@ Before you can start sampling textures you will need to assign these values via 
 Shader myShader = ...;
 
 GLTexture myTexture = ...;
-GLTexture myCubemap = ...;
+GLCubemap myCubemap = ...;
 GLBuffer myBuffer = ...;
 
 myShader.SetValue("cobbleTexture", myTexture);
