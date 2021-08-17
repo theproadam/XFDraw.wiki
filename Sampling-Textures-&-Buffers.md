@@ -1,5 +1,5 @@
 ## Setting up the sampler
-Before you can start sampling textures you will need to assign these values via your shaders `SetValue()` method. While the shader will take care of casting it to a sampler1D/2D/Cube when you execute the shader:
+Before you can start sampling textures you will need to assign these values via your shaders `SetValue()` method. The shader will take care of casting it to a sampler1D/2D/Cube when you execute the shader:
 ```c#
 Shader myShader = ...;
 
