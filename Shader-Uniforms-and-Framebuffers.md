@@ -61,7 +61,7 @@ void main()
     [...]
     if (diff != 0){
         //Transform fragment position into shadow map coordinate
-        vec3 uv = shadowProj * (shadowRot * (pos - shadowPos));
+        vec3 uv = shadowProj * (shadowRot * (frag_pos - shadowCameraPos));
         float shadowDepth = shadowProj.farZ - texture<float>(shadowMap, uv);
     }
     [...]
