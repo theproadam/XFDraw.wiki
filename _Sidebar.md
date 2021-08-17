@@ -8,6 +8,7 @@
 * [Initializing the renderer](https://github.com/theproadam/XFDraw/wiki/Initializing-the-renderer)
 * [Creating a framebuffer](https://github.com/theproadam/XFDraw/wiki/Creating-a-color-and-depth-buffer)
 * [Creating a buffer](https://github.com/theproadam/XFDraw/wiki/Creating-buffers)
+* [Creating a texture](https://github.com/theproadam/XFDraw/wiki/Creating-a-texture)
 * [Blitting to the form](https://github.com/theproadam/XFDraw/wiki/Blitting-to-a-form)
 
 ### Shaders
