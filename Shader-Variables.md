@@ -34,7 +34,7 @@ void main()
 **WARNING: This mode is not accurate in mixed perspective and orthographic modes**
 
 ## gl_FragDepth
-This is a reference pointer to the depth value of the depthbuffer. It is wrapped automatically, so you just it as a `float& gl_FragDepth`.
+This is a reference pointer to the depth value of the depthbuffer. It is wrapped automatically, so you can just treat it as a `float& gl_FragDepth`.
 
 Example usage for a late depth test (Prevent flickering on long forward shader time):
 ```c#
