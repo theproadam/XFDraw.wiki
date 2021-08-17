@@ -1,0 +1,14 @@
+## Key differences from OpenGL
+There are a few key difference that make XFDraw from OpenGL. Obviously the first one is that its a software renderer.
+
+#### Projection is handled internally 
+XFDraw uses a `GLMatrix` to store transform data. You do not need to multiply your vertex by a projection matrix. Interestingly, `GLMatrix` in not even a matrix.
+
+#### Clipping is done via `vec3`'s / `Vector3`'s
+XFDraw uses a vector3/vec3 as its `gl_Position` variable in the vertex shader.
+
+#### Normalized World Coordinates
+XFDraw does not use NWC. After the vertex shader is executed, the triangles are clipped either in a perspective camera view frustrum, a orthograpic (rectangular prism) frustrum or a blended one.
+
+#### Dedicated screenspace shaders
+You do not need to render a quad for a screenspace effect. To improve performance, you can just use the dedicated screenspace shaders, which have extra features for performance. Is is combined with multiple `in` support.
