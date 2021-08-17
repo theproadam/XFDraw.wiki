@@ -17,7 +17,7 @@
 * [Screenspace Shaders](https://github.com/theproadam/XFDraw/wiki/Screenspace-Shaders)
 * [Uniforms and Framebuffers](https://github.com/theproadam/XFDraw/wiki/Shader-Uniforms-and-Framebuffers)
 * [Textures and Buffers](https://github.com/theproadam/XFDraw/wiki/Sampling-Textures-&-Buffers)
-* [Shader Variables] (https://github.com/theproadam/XFDraw/wiki/Shader-Variables)
+* [Shader Variables](https://github.com/theproadam/XFDraw/wiki/Shader-Variables)
 * [Shader Configuration](https://github.com/theproadam/XFDraw/wiki/Shader-Options)
 * [Executing Shaders](https://github.com/theproadam/XFDraw/wiki/Executing-Shaders)
 
