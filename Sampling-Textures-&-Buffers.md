@@ -1,3 +1,17 @@
+## Setting up the sampler
+Before you can start sampling textures you will need to assign these values via your shaders `SetValue()` method. While the shader will take care of casting it to a sampler1D/2D/Cube when you execute the shader:
+```c#
+Shader myShader = ...;
+
+GLTexture myTexture = ...;
+GLTexture myCubemap = ...;
+GLBuffer myBuffer = ...;
+
+myShader.SetValue("cobbleTexture", myTexture);
+myShader.SetValue("skybox", myCubemap);
+myShader.SetValue("random_vectors", myBuffer);
+```
+
 ## Sampling Textures
 To read from a texture you can use the `texture()` function. Obviously you will need a uniform for that:
 ```glsl
@@ -8,7 +22,7 @@ uniform sampler2D myTexture;
 
 void main()
 {
-    FragColor = texture(myTexture, uv_data * textureSize);
+	FragColor = texture(myTexture, uv_data * textureSize);
 }
 ```
 #### WARNING: `texture()` reads the EXACT texture coordinates. It is NOT normalized to `0-1`
@@ -26,8 +40,8 @@ uniform sampler2D myTexture;
 
 void main()
 {
-    vec3 data = texture<vec3>(myTexture, uv_data * textureSize);
-    FragColor = byte4(data.x, data.y, data.z);
+	vec3 data = texture<vec3>(myTexture, uv_data * textureSize);
+	FragColor = byte4(data.x, data.y, data.z);
 }
 ```
 This becomes quite useful when shadow mapping:
@@ -53,3 +67,5 @@ void main()
 	FragColor = texture(skybox, R);
 }
 ```
+
+## Sampling 1 dimensional buffers
