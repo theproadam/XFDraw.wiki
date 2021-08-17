@@ -27,4 +27,4 @@ GLTexture zaxis_noise = new GLTexture(ViewportWidth, ViewportHeight, typeof(Vect
 ```
 
 ### Reading and writing to frame buffers
-See the ![Buffer locking tutorial](https://github.com/theproadam/XFDraw/wiki/Texture-and-Buffer-Read-and-Writing) to see how to read and write to the buffers in c#.
+See the [Buffer locking tutorial](https://github.com/theproadam/XFDraw/wiki/Texture-and-Buffer-Read-and-Writing) to see how to read and write to the buffers in c#.
