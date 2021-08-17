@@ -98,5 +98,18 @@ void main()
 ```
 
 ## Extra textureNEAREST and textureBILINEAR methods.
-You can use these methods to force the shader to use bilinear or nearest interpolation methods. The `texture` method uses these methods after it determines which sampling mode to use.
+You can use these methods to force the shader to use bilinear or nearest interpolation methods. The `texture` method uses these methods after it determines which sampling mode to use:
+```glsl
+out byte4 FragColor;
+in vec2 uv_data;
+uniform vec2 textureSize;
+uniform sampler2D myTexture;
 
+void main()
+{
+	FragColor = textureNEAREST(myTexture, int2(10, 20));
+	//OR
+	FragColor = textureBILINEAR(myTexture, uv_data * textureSize);
+}
+```
+###### Note that textureNEAREST forces you to use int2(x,y)
