@@ -13,7 +13,7 @@ myBuffer = new GLBuffer(new Vector3[] { new Vector3(1,2,3), new Vector3(4,5,6), 
 //10 element float size, note that this array may not be zeroed.
 myBuffer = new GLBuffer(sizeof(float) * 9, 3);
 ```
-Note that you will be required to have a appropriate stride value.
+Note that you will be required to have a appropriate stride value. The element count % stride must be zero.
 
 You can also resize the buffer:
 ```c#
