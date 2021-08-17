@@ -12,7 +12,7 @@
 * [Writing a Shader](https://github.com/theproadam/XFDraw/wiki/Writing-a-shader)
 * [Compiling a Shader](https://github.com/theproadam/XFDraw/wiki/Compiling-Shaders)
 * [Screenspace Shaders](https://github.com/theproadam/XFDraw/wiki/Screenspace-Shaders)
-* [Uniforms and Framebuffers] ()
+* [Uniforms and Framebuffers]()
 * [Textures and Buffers](https://github.com/theproadam/XFDraw/wiki/Sampling-Textures-&-Buffers)
 * [Shader Configuration](https://github.com/theproadam/XFDraw/wiki/Shader-Options)
 
