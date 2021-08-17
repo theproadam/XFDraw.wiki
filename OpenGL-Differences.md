@@ -12,3 +12,6 @@ XFDraw does not use NWC. After the vertex shader is executed, the triangles are 
 
 #### Dedicated screenspace shaders
 You do not need to render a quad for a screenspace effect. To improve performance, you can just use the dedicated screenspace shaders, which have extra features for performance. Is is combined with multiple `in` support.
+
+#### Depthbuffer is encoded as dbuffer = farZ - trueDepth
+This is done like this so it would be faster to clear the depth buffer.
