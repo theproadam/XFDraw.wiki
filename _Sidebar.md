@@ -2,6 +2,7 @@
 * [Home](https://github.com/theproadam/XFDraw/wiki)
 * [Roadmap](https://github.com/theproadam/XFDraw/wiki/Roadmap)
 * [Key issues](https://github.com/theproadam/XFDraw/wiki/Key-Issues)
+* [OpenGL differences](https://github.com/theproadam/XFDraw/wiki/OpenGL-Differences)
 
 ### Quickstart
 * [Initializing the renderer](https://github.com/theproadam/XFDraw/wiki/Initializing-the-renderer)
