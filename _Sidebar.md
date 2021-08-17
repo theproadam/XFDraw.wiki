@@ -17,6 +17,7 @@
 * [Uniforms and Framebuffers](https://github.com/theproadam/XFDraw/wiki/Shader-Uniforms-and-Framebuffers)
 * [Textures and Buffers](https://github.com/theproadam/XFDraw/wiki/Sampling-Textures-&-Buffers)
 * [Shader Configuration](https://github.com/theproadam/XFDraw/wiki/Shader-Options)
+* [Executing Shaders]()
 
 ### Advanced Features
 * [Blitting bitmaps](https://github.com/theproadam/XFDraw/wiki/Blitting-bitmaps)
