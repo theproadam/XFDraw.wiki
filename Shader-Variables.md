@@ -71,5 +71,5 @@ void main()
 }
 
 ```
-###### Note that some of these may or may not work depending on the mode (ie. Wireframe vs Triangle)
+###### Note that some of these may or may not work depending on the mode (ie. Wireframe vs Triangle) and I dont think gl_InstanceID works for the vertex shader
 
