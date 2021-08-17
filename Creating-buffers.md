@@ -11,7 +11,7 @@ myBuffer = new GLBuffer(new float[] { 1, 2, 3, 4, 5, 6, 7, 8, 9}, stride);
 myBuffer = new GLBuffer(new Vector3[] { new Vector3(1,2,3), new Vector3(4,5,6), new Vector3(7,8,9)}, 3);
 
 //10 element float size, note that this array may not be zeroed.
-myBuffer = new GLBuffer(sizeof(float) * 10, 3);
+myBuffer = new GLBuffer(sizeof(float) * 9, 3);
 ```
 Note that you will be required to have a appropriate stride value.
 
