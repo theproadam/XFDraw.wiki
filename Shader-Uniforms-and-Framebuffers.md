@@ -1,5 +1,5 @@
 ## Shader Uniforms and Framebuffers
-To assign the `out`, and `uniform` values of shaders. (or `in` values for screenspace shaders) you will need to use the `SetValue()` and `AssignBuffer()` methods given by the shader class. Each of these methods width/height checks, and ensures the type sizes are the same and keeps a reference, so it *should* be impossible to segfault the application. Note that each framebuffer must be the same width and height, and must have to be the same `typeof()` stride.
+To assign the `out`, and `uniform` values of shaders. (or `in` values for screenspace shaders) you will need to use the `SetValue()` and `AssignBuffer()` methods given by the shader class. Each of these methods width/height checks, and ensures the type sizes are the same and keeps a reference, so it *should* be impossible to segfault the application. Note that each framebuffer must be the same width and height, and must have to be the same `typeof()` stride, as its out/in type.
 
 ## Assigning frame buffers
 To assign a frame buffer just use the `AssignBuffer()` method. Here is the shader code and resultant shader frame buffer linking:<br/>
