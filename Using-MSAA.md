@@ -1,4 +1,4 @@
-## MSAA
+## Using MSAA
 Currently MSAA is broken, however this guide should show you how to use it once it is fixed. Note that you can still currently use MSAA (4x only, anything else will segfault instantly), however it is likely you will segfault the application (even in 4x) as no safety features have been added yet.
 
 Before you begin, you will need to add the MSAA flag to your shader parser: `CompileOption.EnableMSAA`. This will apply the MSAA effect to the FIRST `out` (or maybe the first in/out field (I'm not sure)) of the shader.
