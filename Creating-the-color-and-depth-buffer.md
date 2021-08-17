@@ -20,6 +20,6 @@ And thats it!
 You can also create buffers of custom sizes. Obviously it is recommended to use the base types:
 ```c#
 GLTexture worldBuffer = new GLTexture(ViewportWidth, ViewportHeight, typeof(Vector3));
-GLTexture z_axis_noise = new GLTexture(ViewportWidth, ViewportHeight, typeof(Vector2));
+GLTexture zaxis_noise = new GLTexture(ViewportWidth, ViewportHeight, typeof(Vector2));
 
 ```
