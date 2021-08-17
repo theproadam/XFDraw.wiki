@@ -12,7 +12,7 @@
 * [Writing a Shader](https://github.com/theproadam/XFDraw/wiki/Writing-a-shader)
 * [Compiling a Shader](https://github.com/theproadam/XFDraw/wiki/Compiling-Shaders)
 * [Screenspace Shaders]()
-* [Shader Features](https://github.com/theproadam/XFDraw/wiki/Shader-Options)
+* [Shader Configuration](https://github.com/theproadam/XFDraw/wiki/Shader-Options)
 
 ### Advanced Features
 * [Blitting bitmaps](https://github.com/theproadam/XFDraw/wiki/Blitting-bitmaps)
