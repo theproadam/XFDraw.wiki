@@ -1,0 +1,55 @@
+## Sampling Textures
+To read from a texture you can use the `texture()` function. Obviously you will need a uniform for that:
+```glsl
+out byte4 FragColor;
+in vec2 uv_data;
+uniform vec2 textureSize;
+uniform sampler2D myTexture;
+
+void main()
+{
+    FragColor = texture(myTexture, uv_data * textureSize);
+}
+```
+#### WARNING: `texture()` reads the EXACT texture coordinates. It is NOT normalized to `0-1`
+This just means that a 800x600 texture will return the w:800 and h:600 pixel when doing `texture(myTexture, vec2(799, 699);`
+#### WARNING: `texture()` outputs 32bpp ARGB integers in byte4 format.
+This just means that calling `texture` without any templates will return a byte4 type
+
+## Sampling non-32bpp ARGB textures:
+To read from textures that contain a stride of `vec3`, `vec2` or `float`, you will need to use templates:
+```glsl
+out byte4 FragColor;
+in vec2 uv_data;
+uniform vec2 textureSize;
+uniform sampler2D myTexture;
+
+void main()
+{
+    vec3 data = texture<vec3>(myTexture, uv_data * textureSize);
+    FragColor = byte4(data.x, data.y, data.z);
+}
+```
+This becomes quite useful when shadow mapping:
+```glsl
+float shadow_coord = texture<float>(myTexture, uv_data * textureSize);
+ShadowCheck(shadow_coord);
+```
+You can also just `T result = *(T*)&data;` if the type sizes are identical, but that is not very convenient. 
+
+## Sampling cubemaps
+Sampling a cubemap is done the same way you would do it in OpenGL:
+```glsl
+out byte4 FragColor;
+in vec3 norm_data;
+in vec3 frag_pos;
+uniform samplerCube skybox;
+uniform vec3 camera_Pos;
+
+void main()
+{
+	vec3 I = frag_pos - camera_Pos;
+	vec3 R = reflect(I, norm_data);
+	FragColor = texture(skybox, R);
+}
+```
