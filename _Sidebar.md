@@ -6,7 +6,8 @@
 
 ### Quickstart
 * [Initializing the renderer](https://github.com/theproadam/XFDraw/wiki/Initializing-the-renderer)
-* [Creating a framebuffer](https://github.com/theproadam/XFDraw/wiki/Creating-the-color-and-depth-buffer)
+* [Creating a framebuffer](https://github.com/theproadam/XFDraw/wiki/Creating-a-color-and-depth-buffer)
+* [Creating a buffer]()
 * [Blitting to the form](https://github.com/theproadam/XFDraw/wiki/Blitting-to-a-form)
 
 ### Shaders
