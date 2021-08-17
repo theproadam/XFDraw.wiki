@@ -1,5 +1,5 @@
 ## Creating buffers
-`GLBuffer`'s are used to store vertex data for rendering objects, or for being sampled by a `sampler1D`. You can create an "empty" GLBuffer, or import a float or Vector3 array:
+`GLBuffer`'s are used to store vertex data for rendering objects, or for being sampled by a `sampler1D`. You can create a empty (non-zeroed) GLBuffer, or import a float or Vector3 array:
 ```c#
 GLBuffer myBuffer;
 int stride = 3;
@@ -13,7 +13,7 @@ myBuffer = new GLBuffer(new Vector3[] { new Vector3(1,2,3), new Vector3(4,5,6), 
 //10 element float size, note that this array may not be zeroed.
 myBuffer = new GLBuffer(sizeof(float) * 9, 3);
 ```
-Note that you will be required to have a appropriate stride value. The element count % stride must be zero.
+Note that you will be required to have a appropriate stride value. The element count % stride must be zero. The GLBuffer values must be floats of groups of floats (Vector2 or Vector3).
 
 You can also resize the buffer:
 ```c#
