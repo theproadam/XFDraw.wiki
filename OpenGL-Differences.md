@@ -42,4 +42,4 @@ When working between your C# code and the shader code, many types are not exactl
 | `samplerCube` | Managed       | `GLCubemap`       |
 
 The last three items are managed, meaning that they the references to the GL classes are kept and those buffers are only locked when the Draw/Pass command is issued. This prevents writing to a buffer while it is being resized. `GLMatrix` is auto cast to an internal type `GLMat` which is 56 bytes in size.
-###### Keep in mind XFDraw `SetValue()` and `AssignBuffer()` do not perform type checking. They only perform size checking. This means that you can use Color4/byte4/int interchangably when using SetValue() or AssignBuffer()
+###### Keep in mind XFDraw `SetValue()` and `AssignBuffer()` do not perform type checking. They only perform size checking. This means that you can use Color4/byte4/int interchangeably when using SetValue() or AssignBuffer()
