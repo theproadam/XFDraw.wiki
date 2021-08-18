@@ -28,6 +28,9 @@ void main()
 ```
 The parser will merge `else` and `return` into `elsereturn;` which won't compile. This is due to the parser deleting all lines and merging everything into one long string to remove block comments. A fix should be released in a while.
 
+## Some structs are missing operators
+Some structs are missing operators such as the `vec4` struct. Additionally, some operators like `vec3` * `float` must be in vec3 * float format and not the otherway around.
+
 ## Some math.h functions are slow
 It is strongly recommended to use your own min, max and abs functions as for some reason the ones from `math.h` are very slow.
 
