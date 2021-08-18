@@ -21,3 +21,15 @@ When you use the `texture()` function, it will return your data based of the exa
 
 #### Depthbuffer is encoded as dbuffer = farZ - trueDepth
 This is done like this so it would be faster to clear the depth buffer.
+
+## Type differences
+| C++/GLSL Type | Size (Bytes)  | C# Equivalent     |
+| ------------- | ------------- | ----------------- |
+| `byte4`       | 4             | `Color4`          |
+| `int2`        | 8             | Not implemented   |
+| `vec2`        | 8             | `Vector2`         |
+| `vec3`        | 12            | `Vector3`         |
+| `vec4`        | 16            | `Vector4`         |
+| `mat3`        | 36            | `Matrix3x3`       |
+| `mat4`        | 64            | `Matrix4x4`       |
+| `GLMatrix`    | 56            | `GLMatrix`        |
