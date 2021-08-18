@@ -23,6 +23,8 @@ When you use the `texture()` function, it will return your data based of the exa
 This is done like this so it would be faster to clear the depth buffer.
 
 ## Type differences
+When working between your C# code and the shader code, many types are not exactly the same name. This was done so that the shader language was very similar to GLSL, but the C# side also was very similar to C#/Unity.
+
 | C++/GLSL Type | Size (Bytes)  | C# Equivalent     |
 | ------------- | ------------- | ----------------- |
 | `byte4`       | 4             | `Color4`          |
