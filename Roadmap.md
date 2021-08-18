@@ -1,3 +1,7 @@
+## v.5.x
+- Allow quads to be rendered
+- Add fixed tessellation options
+
 ## v0.5.0
 - Release v0.5.0 version
 
