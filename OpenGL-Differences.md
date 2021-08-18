@@ -28,10 +28,18 @@ When working between your C# code and the shader code, many types are not exactl
 | C++/GLSL Type | Size (Bytes)  | C# Equivalent     |
 | ------------- | ------------- | ----------------- |
 | `byte4`       | 4             | `Color4`          |
+| `int`         | 4             | `int`             |
+| `float`       | 4             | `float`           |
 | `int2`        | 8             | Not implemented   |
 | `vec2`        | 8             | `Vector2`         |
 | `vec3`        | 12            | `Vector3`         |
 | `vec4`        | 16            | `Vector4`         |
 | `mat3`        | 36            | `Matrix3x3`       |
 | `mat4`        | 64            | `Matrix4x4`       |
-| `GLMatrix`    | 56            | `GLMatrix`        |
+| `GLMatrix`    | 56/Auto Cast  | `GLMatrix`        |
+| `sampler1D`   | Managed       | `GLBuffer`        |
+| `sampler2D`   | Managed       | `GLTexture`       |
+| `samplerCube` | Managed       | `GLCubemap`       |
+
+The last three items are managed, meaning that they the references to the GL classes are kept and those buffers are only locked when the Draw/Pass command is issued. This prevents writing to a buffer while it is being resized. `GLMatrix` is auto cast to an internal type `GLMat` which is 56 bytes in size.
+###### Keep in mind XFDraw `SetValue()` and `AssignBuffer()` do not perform type checking. They only perform size checking.
