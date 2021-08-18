@@ -10,6 +10,9 @@ XFDraw uses a vector3/vec3 as its `gl_Position` variable in the vertex shader.
 #### Normalized World Coordinates
 XFDraw does not use NWC. After the vertex shader is executed, the triangles are clipped either in a perspective camera view frustrum, a orthograpic (rectangular prism) frustrum or a blended one. At this stage they are still in 3D camera space. Finally they are transformed from 3D to 2D coordinates.
 
+#### Color framebuffers are stored in byte4 format
+To save memory bandwidth and improve bliting performance, XFDraw stores colors in BGRA format. While you can always store things in `vec4` format and convert the values to BGRA afterwards, by default every demo utilizes byte4's.
+
 #### Dedicated screenspace shaders
 You do not need to render a quad for a screenspace effect. To improve performance, you can just use the dedicated screenspace shaders, which have extra features for performance. Is is combined with multiple `in` support.
 
