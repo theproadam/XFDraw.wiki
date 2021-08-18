@@ -44,6 +44,7 @@ Afterwards you can merge the MSAA buffers into the colorbuffer:
 void RenderFrame()
 {
       [...]
+      //Blend the MSAA buffers into the linked color buffer
       MSAA.Run();
 
       //Finally display the image
