@@ -53,7 +53,7 @@ The XFParser includes a few compile options in the form of the `CompileOption` e
 | CompileOption.None           | Yes          | Self-Explanatory |
 | CompileOption.AddInlineAll   | No           | Inlines all shader methods (NOT `void main()
 | CompileOption.ForceRecompile | Yes          | Forcefully recompiles the shader regardless if changes were made
-| CompileOption.DoNotSerialize | Yes          | Skips shader data serialization. This will prevent you from loading shader dll's
+| CompileOption.DoNotSerialize | Yes          | Skips shader data serialization. This will prevent you from loading shader dll's directly.
 | CompileOption.EnableMSAA     | Mostly       | Enable MSAA data. Unfortunately MSAA is currently broken
 | CompileOption.EnableSIMD     | No           | Includes special matrix multiplication and bilinear sampling functions
 | CompileOption.IncludeCstdio  | Yes          | Includes `cstdio.h` for `printf` debugging support
