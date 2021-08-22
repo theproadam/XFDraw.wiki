@@ -60,5 +60,5 @@ The XFParser includes a few compile options in the form of the `CompileOption` e
 | CompileOption.UseOMP         | Partially    | Forces the shader to use OpenMP parallelization
 | CompileOption.UsePPL         | Partially    | Forces the shader to use the parallel pattern library
 | CompileOption.UseFor         | Partially    | Disables all parallelization
-
+###### Note: By default screenspace shaders use OpenMP and non screenspace shaders use the parallel patterns library. Note that OpenMP had a massive performance loss when a large amount of faces were clipped. Because of this it is recommended to leave the parallelization on it default settings.
 
