@@ -29,10 +29,10 @@ XFDraw support Wireframe and triangle modes.
 
 Example code:
 ```c#
-GL.Draw(vertexBuffer, yourSahder, depthBuffer, projectionMatrix, GLMode.Triangle);
+GL.Draw(vertexBuffer, yourShader, depthBuffer, projectionMatrix, GLMode.Triangle);
 
 //Or
-GL.Draw(vertexBuffer, yourSahder, depthBuffer, projectionMatrix, GLMode.Triangle, startIndex, stopIndex);
+GL.Draw(vertexBuffer, yourShader, depthBuffer, projectionMatrix, GLMode.Triangle, startIndex, stopIndex);
 ```
 
 ### Notes
