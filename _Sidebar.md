@@ -31,3 +31,4 @@
 * [Fast Vignette Shader](https://github.com/theproadam/XFDraw/wiki/Fast-Vignette-Shader)
 * [Fast Skybox Drawing](https://github.com/theproadam/XFDraw/wiki/Fast-Skybox)
 * [Fast FXAA Pass](https://github.com/theproadam/XFDraw/wiki/Fast-FXAA-Pass)
+* [Fast Blur Pass](https://github.com/theproadam/XFDraw/wiki/Fast-Blur-Pass)
