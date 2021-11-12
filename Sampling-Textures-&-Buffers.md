@@ -26,7 +26,7 @@ void main()
 }
 ```
 #### WARNING: `texture()` reads the EXACT texture coordinates. It is NOT normalized to `0-1`
-This just means that a 800x600 texture will return the w:800 and h:600 pixel when doing `texture(myTexture, vec2(799, 699);`
+This just means that a 800x600 texture will return the w:800 and h:600 pixel when doing `texture(myTexture, vec2(799, 599);`
 #### WARNING: `texture()` outputs 32bpp ARGB integers in byte4 format.
 This just means that calling `texture` without any templates will return a byte4 type
 
