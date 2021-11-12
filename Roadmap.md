@@ -1,7 +1,12 @@
-## v.5.x
+## v0.6.x
 - Allow quads to be rendered
 - Add fixed tessellation options
 - Add AVX high speed blur
+
+## v0.5.x
+- Add special `checkerboard` variable
+- Add direct scaling support
+- Add fast resize
 
 ## v0.5.0
 - Release v0.5.0 version
