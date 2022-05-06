@@ -1,5 +1,5 @@
 ## Performance Box Blur
-XFDraw includes a built in two pass 3x3 and 5x5 box blur pass that should take anywhere from 1.1ms for 3x3 blur and 2ms for the 5x5 blur. It is obviously faster than any custom written shader script, as it skips the edge pixels when blurring.
+XFDraw includes a built in two pass 3x3 and 5x5 box blur pass that should take anywhere from 1.1ms for 3x3 blur and 2ms for the 5x5 blur. It is obviously faster than any custom written shader script, as it skips the edge pixels when blurring, thus saving boundary condition computation time.
 
 ###### WARNING: The blur feature requires a temporary buffer as it is a two pass algorithm.
 
