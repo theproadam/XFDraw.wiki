@@ -31,7 +31,7 @@ void main()
 ## gl_FragPos
 `gl_FragPos` gives the X and y position of the fragment in camera space. Its Z value will be the fragments actual depth value.
 
-**WARNING: This mode is not accurate in mixed perspective and orthographic modes**
+**WARNING: This mode is not accurate in mixed perspective and orthographic modes. For a accurate result, please just interpolate them via the vertex shader, like you would do with OpenGL**
 
 ## gl_FragDepth
 This is a reference pointer to the depth value of the depthbuffer. It is wrapped automatically, so you can just treat it as a `float& gl_FragDepth`.
